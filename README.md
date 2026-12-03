@@ -10,10 +10,14 @@
 
 ## Showroom screenshots
 
-| Corolla in Interactive 3D | Vehicle catalog | Mobile storefront |
+| Fortuner in Interactive 3D | Vehicle catalog | Mobile storefront |
 | :---: | :---: | :---: |
-| [![Corolla model with camera, lighting, paint, and door controls](docs/screenshots/corolla-interactive.png)](docs/screenshots/corolla-interactive.png) | [![Desktop Toyota catalog with filters and vehicle cards](docs/screenshots/vehicle-catalog.png)](docs/screenshots/vehicle-catalog.png) | [<img src="docs/screenshots/mobile-homepage.png" width="210" alt="Responsive homepage with a compact navigation menu">](docs/screenshots/mobile-homepage.png) |
-| Orbit the Corolla and adjust its paint or open its panels. | Filter the collection by body style or search by model. | The hero and primary actions adapt to a narrow screen. |
+| [![Silver 2015 Toyota Fortuner in the live 3D showroom, viewed from the front three-quarter angle](docs/screenshots/fortuner-3d.png)](docs/screenshots/fortuner-3d.png) | [![Desktop Toyota catalog with filters and vehicle cards](docs/screenshots/vehicle-catalog.png)](docs/screenshots/vehicle-catalog.png) | [<img src="docs/screenshots/mobile-homepage.png" width="210" alt="Responsive homepage with a compact navigation menu">](docs/screenshots/mobile-homepage.png) |
+| Orbit the 2015 Fortuner and zoom in on its exterior. | Filter the collection by body style or search by model. | The hero and primary actions adapt to a narrow screen. |
+
+The Fortuner reference is hosted on Sketchfab. Model and textures by emperator biker, with export and edits by BHP3D. [Model source](https://sketchfab.com/3d-models/663a6ab1ca4248acb3d0468cb23ad52b) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+[See the Corolla’s native 3D controls](docs/screenshots/corolla-interactive.png) for paint, lighting, and movable panels.
 
 ## Features
 
