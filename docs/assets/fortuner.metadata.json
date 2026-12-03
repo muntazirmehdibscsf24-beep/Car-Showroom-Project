@@ -1,0 +1,352 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "22a2f677efad4d7bbca5ad45f9b5868e",
+      "name": "Cars & Vehicles",
+      "slug": "cars-vehicles",
+      "uri": "https://api.sketchfab.com/v3/categories/22a2f677efad4d7bbca5ad45f9b5868e",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/45dd0cc0860ac57fcd63bde1cc3f2b7c-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/22a2f677efad4d7bbca5ad45f9b5868e/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/22a2f677efad4d7bbca5ad45f9b5868e/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 3,
+  "createdAt": "2024-07-07T14:02:06.552115",
+  "embedUrl": "https://sketchfab.com/models/663a6ab1ca4248acb3d0468cb23ad52b/embed",
+  "faceCount": 378281,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 169,
+  "name": "2015 Toyota Fortuner",
+  "publishedAt": "2024-07-08T10:27:26.497929",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "wheel",
+      "slug": "wheel",
+      "uri": "https://api.sketchfab.com/v3/tags/wheel"
+    },
+    {
+      "name": "truck",
+      "slug": "truck",
+      "uri": "https://api.sketchfab.com/v3/tags/truck"
+    },
+    {
+      "name": "tall",
+      "slug": "tall",
+      "uri": "https://api.sketchfab.com/v3/tags/tall"
+    },
+    {
+      "name": "frame",
+      "slug": "frame",
+      "uri": "https://api.sketchfab.com/v3/tags/frame"
+    },
+    {
+      "name": "japan",
+      "slug": "japan",
+      "uri": "https://api.sketchfab.com/v3/tags/japan"
+    },
+    {
+      "name": "high",
+      "slug": "high",
+      "uri": "https://api.sketchfab.com/v3/tags/high"
+    },
+    {
+      "name": "suv",
+      "slug": "suv",
+      "uri": "https://api.sketchfab.com/v3/tags/suv"
+    },
+    {
+      "name": "360",
+      "slug": "360",
+      "uri": "https://api.sketchfab.com/v3/tags/360"
+    },
+    {
+      "name": "exterior",
+      "slug": "exterior",
+      "uri": "https://api.sketchfab.com/v3/tags/exterior"
+    },
+    {
+      "name": "export",
+      "slug": "export",
+      "uri": "https://api.sketchfab.com/v3/tags/export"
+    },
+    {
+      "name": "ladder",
+      "slug": "ladder",
+      "uri": "https://api.sketchfab.com/v3/tags/ladder"
+    },
+    {
+      "name": "medium",
+      "slug": "medium",
+      "uri": "https://api.sketchfab.com/v3/tags/medium"
+    },
+    {
+      "name": "pickup",
+      "slug": "pickup",
+      "uri": "https://api.sketchfab.com/v3/tags/pickup"
+    },
+    {
+      "name": "gta",
+      "slug": "gta",
+      "uri": "https://api.sketchfab.com/v3/tags/gta"
+    },
+    {
+      "name": "mid",
+      "slug": "mid",
+      "uri": "https://api.sketchfab.com/v3/tags/mid"
+    },
+    {
+      "name": "silver",
+      "slug": "silver",
+      "uri": "https://api.sketchfab.com/v3/tags/silver"
+    },
+    {
+      "name": "ready",
+      "slug": "ready",
+      "uri": "https://api.sketchfab.com/v3/tags/ready"
+    },
+    {
+      "name": "on",
+      "slug": "on",
+      "uri": "https://api.sketchfab.com/v3/tags/on"
+    },
+    {
+      "name": "india",
+      "slug": "india",
+      "uri": "https://api.sketchfab.com/v3/tags/india"
+    },
+    {
+      "name": "view",
+      "slug": "view",
+      "uri": "https://api.sketchfab.com/v3/tags/view"
+    },
+    {
+      "name": "toyota",
+      "slug": "toyota",
+      "uri": "https://api.sketchfab.com/v3/tags/toyota"
+    },
+    {
+      "name": "indonesia",
+      "slug": "indonesia",
+      "uri": "https://api.sketchfab.com/v3/tags/indonesia"
+    },
+    {
+      "name": "sa",
+      "slug": "sa",
+      "uri": "https://api.sketchfab.com/v3/tags/sa"
+    },
+    {
+      "name": "2004",
+      "slug": "2004",
+      "uri": "https://api.sketchfab.com/v3/tags/2004"
+    },
+    {
+      "name": "2015",
+      "slug": "2015",
+      "uri": "https://api.sketchfab.com/v3/tags/2015"
+    },
+    {
+      "name": "metallic",
+      "slug": "metallic",
+      "uri": "https://api.sketchfab.com/v3/tags/metallic"
+    },
+    {
+      "name": "Hilux",
+      "slug": "hilux",
+      "uri": "https://api.sketchfab.com/v3/tags/hilux"
+    },
+    {
+      "name": "Alloy",
+      "slug": "alloy",
+      "uri": "https://api.sketchfab.com/v3/tags/alloy"
+    },
+    {
+      "name": "trd",
+      "slug": "trd",
+      "uri": "https://api.sketchfab.com/v3/tags/trd"
+    },
+    {
+      "name": "innova",
+      "slug": "innova",
+      "uri": "https://api.sketchfab.com/v3/tags/innova"
+    },
+    {
+      "name": "gtasa",
+      "slug": "gtasa",
+      "uri": "https://api.sketchfab.com/v3/tags/gtasa"
+    },
+    {
+      "name": "game",
+      "slug": "game",
+      "uri": "https://api.sketchfab.com/v3/tags/game"
+    },
+    {
+      "name": "vehicle",
+      "slug": "vehicle",
+      "uri": "https://api.sketchfab.com/v3/tags/vehicle"
+    },
+    {
+      "name": "low",
+      "slug": "low",
+      "uri": "https://api.sketchfab.com/v3/tags/low"
+    },
+    {
+      "name": "poly",
+      "slug": "poly",
+      "uri": "https://api.sketchfab.com/v3/tags/poly"
+    },
+    {
+      "name": "car",
+      "slug": "car",
+      "uri": "https://api.sketchfab.com/v3/tags/car"
+    },
+    {
+      "name": "interior",
+      "slug": "interior",
+      "uri": "https://api.sketchfab.com/v3/tags/interior"
+    },
+    {
+      "name": "gameready",
+      "slug": "gameready",
+      "uri": "https://api.sketchfab.com/v3/tags/gameready"
+    },
+    {
+      "name": "fortuner",
+      "slug": "fortuner",
+      "uri": "https://api.sketchfab.com/v3/tags/fortuner"
+    },
+    {
+      "name": "sw4",
+      "slug": "sw4",
+      "uri": "https://api.sketchfab.com/v3/tags/sw4"
+    },
+    {
+      "name": "noai1",
+      "slug": "noai1",
+      "uri": "https://api.sketchfab.com/v3/tags/noai1"
+    },
+    {
+      "name": "legender",
+      "slug": "legender",
+      "uri": "https://api.sketchfab.com/v3/tags/legender"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "8049a6f9d0a14236a6f4fd27264bc346",
+        "width": 64,
+        "height": 36,
+        "size": 1144,
+        "url": "https://media.sketchfab.com/models/663a6ab1ca4248acb3d0468cb23ad52b/thumbnails/4abc06d03e874182b3a19ba6a7fcf095/35a49b10b3e149d09e507cfb7d44c191.jpeg"
+      },
+      {
+        "uid": "9108cca3315640baa2928499b63eccb8",
+        "width": 256,
+        "height": 144,
+        "size": 4990,
+        "url": "https://media.sketchfab.com/models/663a6ab1ca4248acb3d0468cb23ad52b/thumbnails/4abc06d03e874182b3a19ba6a7fcf095/6fdb2f4a51ff4eb3bce772d7f166250f.jpeg"
+      },
+      {
+        "uid": "a972969b69974a1b8e828904c0494c49",
+        "width": 720,
+        "height": 405,
+        "size": 23932,
+        "url": "https://media.sketchfab.com/models/663a6ab1ca4248acb3d0468cb23ad52b/thumbnails/4abc06d03e874182b3a19ba6a7fcf095/c0264efc3ed245089a0ff51993663841.jpeg"
+      },
+      {
+        "uid": "da8a6b506fbd462da636b2ce2d0c2cd8",
+        "width": 1024,
+        "height": 576,
+        "size": 42080,
+        "url": "https://media.sketchfab.com/models/663a6ab1ca4248acb3d0468cb23ad52b/thumbnails/4abc06d03e874182b3a19ba6a7fcf095/cdf216a3dafd405c9b6e681b19e9799a.jpeg"
+      },
+      {
+        "uid": "75d5612b6bbf4afe87ccb93e25921fc6",
+        "width": 1920,
+        "height": 1080,
+        "size": 137554,
+        "url": "https://media.sketchfab.com/models/663a6ab1ca4248acb3d0468cb23ad52b/thumbnails/4abc06d03e874182b3a19ba6a7fcf095/10c5c6704cb24882aa54b05f3f680d09.jpeg"
+      }
+    ]
+  },
+  "uid": "663a6ab1ca4248acb3d0468cb23ad52b",
+  "uri": "https://api.sketchfab.com/v3/models/663a6ab1ca4248acb3d0468cb23ad52b",
+  "user": {
+    "uid": "6dedb3e917d0461dbe3c893d055d120c",
+    "username": "BHP3D",
+    "displayName": "BHP3D",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/BHP3D",
+    "avatar": {
+      "uid": "87a4d440d26147a4bba588f8887ea90c",
+      "uri": "https://api.sketchfab.com/v3/avatars/87a4d440d26147a4bba588f8887ea90c",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 9465,
+          "url": "https://media.sketchfab.com/avatars/87a4d440d26147a4bba588f8887ea90c/5d32b021f28249e3a3f784dafd2d1f93.png"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 8269,
+          "url": "https://media.sketchfab.com/avatars/87a4d440d26147a4bba588f8887ea90c/2006bb7576a24d31b68a3b64fbb07f64.png"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 3316,
+          "url": "https://media.sketchfab.com/avatars/87a4d440d26147a4bba588f8887ea90c/d6702a9ffd95463e842b18fa829c213a.png"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1815,
+          "url": "https://media.sketchfab.com/avatars/87a4d440d26147a4bba588f8887ea90c/a09ce97ae5ee4270841c82c436db7196.png"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/6dedb3e917d0461dbe3c893d055d120c"
+  },
+  "vertexCount": 206422,
+  "viewCount": 19917,
+  "viewerUrl": "https://sketchfab.com/3d-models/2015-toyota-fortuner-663a6ab1ca4248acb3d0468cb23ad52b",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "**NoAI: This model may not be used in datasets for, in the development of, or as inputs to generative AI programs.**\n\n2015 Toyota Fortuner exported from a GTA SA mod.\n\nCredits:emperator biker: model and textures and BHP3D: exporting, model and texture editing.\n\nAbout car: The Toyota Fortuner, also known as the Toyota SW4, is a mid-size SUV manufactured by the Japanese automaker Toyota since 2004. Built on the Hilux pickup truck platform, it features two/three rows of seats and is available in either rear-wheel drive or four-wheel drive configuration. It is a part of Toyota's IMV project for emerging markets, which also includes the Hilux and the Innova.\n\nTaken from Wikipedia",
+  "price": null,
+  "downloadCount": 6262,
+  "editorUrl": "https://sketchfab.com/models/663a6ab1ca4248acb3d0468cb23ad52b/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2024-07-08T10:27:26.605671",
+  "pbrType": null,
+  "textureCount": 13,
+  "materialCount": 23
+}

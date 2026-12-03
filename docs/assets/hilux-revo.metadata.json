@@ -1,0 +1,177 @@
+{
+  "animationCount": 1,
+  "categories": [
+    {
+      "uid": "22a2f677efad4d7bbca5ad45f9b5868e",
+      "name": "Cars & Vehicles",
+      "slug": "cars-vehicles",
+      "uri": "https://api.sketchfab.com/v3/categories/22a2f677efad4d7bbca5ad45f9b5868e",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/45dd0cc0860ac57fcd63bde1cc3f2b7c-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/22a2f677efad4d7bbca5ad45f9b5868e/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/22a2f677efad4d7bbca5ad45f9b5868e/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 18,
+  "createdAt": "2024-10-25T20:29:14.091282",
+  "embedUrl": "https://sketchfab.com/models/04ae6d8e07e84f55a9e1d7e3261be171/embed",
+  "faceCount": 1168545,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 385,
+  "name": "Toyota Hilux Revo Prerunner 2021",
+  "publishedAt": "2024-10-25T21:59:59.394105",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "3dmodels",
+      "slug": "3dmodels",
+      "uri": "https://api.sketchfab.com/v3/tags/3dmodels"
+    },
+    {
+      "name": "cars",
+      "slug": "cars",
+      "uri": "https://api.sketchfab.com/v3/tags/cars"
+    },
+    {
+      "name": "toyota",
+      "slug": "toyota",
+      "uri": "https://api.sketchfab.com/v3/tags/toyota"
+    },
+    {
+      "name": "Free3DModel",
+      "slug": "free3dmodel",
+      "uri": "https://api.sketchfab.com/v3/tags/free3dmodel"
+    },
+    {
+      "name": "Hilux",
+      "slug": "hilux",
+      "uri": "https://api.sketchfab.com/v3/tags/hilux"
+    },
+    {
+      "name": "vehicle",
+      "slug": "vehicle",
+      "uri": "https://api.sketchfab.com/v3/tags/vehicle"
+    },
+    {
+      "name": "free",
+      "slug": "free",
+      "uri": "https://api.sketchfab.com/v3/tags/free"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "457cf3f221cb463ebc93c42fe8384c2a",
+        "width": 64,
+        "height": 36,
+        "size": 1403,
+        "url": "https://media.sketchfab.com/models/04ae6d8e07e84f55a9e1d7e3261be171/thumbnails/ff05c4af2b484cb1bcca9fa2b000b9f4/5ba804611b764ce7a2255bd2137285fe.jpeg"
+      },
+      {
+        "uid": "7cda14da59f34952a5bcde948c87cdcd",
+        "width": 256,
+        "height": 144,
+        "size": 7435,
+        "url": "https://media.sketchfab.com/models/04ae6d8e07e84f55a9e1d7e3261be171/thumbnails/ff05c4af2b484cb1bcca9fa2b000b9f4/9a8c59e01b634668b076f79a98a1ff35.jpeg"
+      },
+      {
+        "uid": "01d7687359ca41309a18eed8b572dfe1",
+        "width": 720,
+        "height": 405,
+        "size": 35693,
+        "url": "https://media.sketchfab.com/models/04ae6d8e07e84f55a9e1d7e3261be171/thumbnails/ff05c4af2b484cb1bcca9fa2b000b9f4/08545723b58a46aaa086319e18f94c76.jpeg"
+      },
+      {
+        "uid": "e4f3bb621b654def9edfe2f7244740cf",
+        "width": 1024,
+        "height": 576,
+        "size": 60487,
+        "url": "https://media.sketchfab.com/models/04ae6d8e07e84f55a9e1d7e3261be171/thumbnails/ff05c4af2b484cb1bcca9fa2b000b9f4/5a3a1d6467284dd5bf7d0656b222f7a0.jpeg"
+      },
+      {
+        "uid": "869b445be63e4b13bdf6533530641988",
+        "width": 1920,
+        "height": 1080,
+        "size": 179548,
+        "url": "https://media.sketchfab.com/models/04ae6d8e07e84f55a9e1d7e3261be171/thumbnails/ff05c4af2b484cb1bcca9fa2b000b9f4/6d98ff64395b412f89e7972ab888bc8a.jpeg"
+      }
+    ]
+  },
+  "uid": "04ae6d8e07e84f55a9e1d7e3261be171",
+  "uri": "https://api.sketchfab.com/v3/models/04ae6d8e07e84f55a9e1d7e3261be171",
+  "user": {
+    "uid": "5b2d046a293146dbbd05495c59e819c7",
+    "username": "Asadawut.Kaewma",
+    "displayName": "Asadawut.Kaewma",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/Asadawut.Kaewma",
+    "avatar": {
+      "uid": "501ddd170a294ecf964ff69b68dab909",
+      "uri": "https://api.sketchfab.com/v3/avatars/501ddd170a294ecf964ff69b68dab909",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 2914,
+          "url": "https://media.sketchfab.com/avatars/501ddd170a294ecf964ff69b68dab909/570dbec0c9e747c3b2aec166f8bedfa7.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 2542,
+          "url": "https://media.sketchfab.com/avatars/501ddd170a294ecf964ff69b68dab909/4e3cf921dc5a45bdbd7a432e8cee1c69.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1080,
+          "url": "https://media.sketchfab.com/avatars/501ddd170a294ecf964ff69b68dab909/d71834a3f3784d679e7fd7a06c65118f.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 715,
+          "url": "https://media.sketchfab.com/avatars/501ddd170a294ecf964ff69b68dab909/97706492077e4b838738bbca46ef8c2b.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/5b2d046a293146dbbd05495c59e819c7"
+  },
+  "vertexCount": 637911,
+  "viewCount": 40432,
+  "viewerUrl": "https://sketchfab.com/3d-models/toyota-hilux-revo-prerunner-2021-04ae6d8e07e84f55a9e1d7e3261be171",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "Toyota Hilux Revo Prerunner 2021 Model from Toyota India Website\nYou can follow me in another platform by the link below https://www.facebook.com/ArmgarageTH",
+  "price": null,
+  "downloadCount": 14206,
+  "editorUrl": "https://sketchfab.com/models/04ae6d8e07e84f55a9e1d7e3261be171/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2025-06-10T05:02:32.433607",
+  "pbrType": null,
+  "textureCount": 25,
+  "materialCount": 54
+}

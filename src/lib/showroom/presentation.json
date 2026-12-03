@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "corolla-2014-hero",
+      "assetId": "corolla-2014",
+      "sourceSha256": "0ed1a4aa573470938abe8d774ff3101c1c50c058a4cf75e0344b9d20dc51ecb9",
+      "lookVersion": 1,
+      "kind": "still",
+      "label": "Front three-quarter",
+      "src": "/renders/corolla-2014/hero-4k.jpg",
+      "preview": "/renders/corolla-2014/hero-preview.jpg",
+      "width": 3840,
+      "height": 2160,
+      "finish": "#e7e1d8",
+      "environment": "studio",
+      "renderer": "Blender 4.5.9 LTS / Cycles",
+      "samples": 32,
+      "credit": "Armored Wave / OpenX Assets \u00b7 2014 reference; trim differs"
+    },
+    {
+      "id": "corolla-2014-rear",
+      "assetId": "corolla-2014",
+      "sourceSha256": "0ed1a4aa573470938abe8d774ff3101c1c50c058a4cf75e0344b9d20dc51ecb9",
+      "lookVersion": 1,
+      "kind": "still",
+      "label": "Rear three-quarter",
+      "src": "/renders/corolla-2014/rear-4k.jpg",
+      "preview": "/renders/corolla-2014/rear-preview.jpg",
+      "width": 3840,
+      "height": 2160,
+      "finish": "#e7e1d8",
+      "environment": "studio",
+      "renderer": "Blender 4.5.9 LTS / Cycles",
+      "samples": 32,
+      "credit": "Armored Wave / OpenX Assets \u00b7 2014 reference; trim differs"
+    },
+    {
+      "id": "corolla-2014-cabin",
+      "assetId": "corolla-2014",
+      "sourceSha256": "0ed1a4aa573470938abe8d774ff3101c1c50c058a4cf75e0344b9d20dc51ecb9",
+      "lookVersion": 1,
+      "kind": "panorama",
+      "label": "Cabin \u00b7 limited reference detail",
+      "src": "/renders/corolla-2014/cabin-4k.jpg",
+      "preview": "/renders/corolla-2014/cabin-preview.jpg",
+      "width": 4096,
+      "height": 2048,
+      "finish": "#e7e1d8",
+      "environment": "studio",
+      "renderer": "Blender 4.5.9 LTS / Cycles",
+      "samples": 32,
+      "credit": "Armored Wave / OpenX Assets \u00b7 2014 reference; trim differs"
+    },
+    {
+      "id": "corolla-2014-film",
+      "assetId": "corolla-2014",
+      "sourceSha256": "0ed1a4aa573470938abe8d774ff3101c1c50c058a4cf75e0344b9d20dc51ecb9",
+      "lookVersion": 1,
+      "kind": "video",
+      "label": "Atelier camera study",
+      "src": "/renders/corolla-2014/cinematic.mp4",
+      "preview": "/renders/corolla-2014/hero-preview.jpg",
+      "width": 1280,
+      "height": 720,
+      "finish": "#e7e1d8",
+      "environment": "studio",
+      "renderer": "Blender 4.5.9 LTS / Cycles",
+      "samples": 16,
+      "credit": "Armored Wave / OpenX Assets \u00b7 2014 reference; trim differs"
+    }
+  ]
+}

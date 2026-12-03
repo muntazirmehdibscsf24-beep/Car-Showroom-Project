@@ -1,0 +1,14 @@
+node_modules/
+.npm-cache/
+.next/
+out/
+.env*
+!.env.example
+next-env.d.ts
+*.tsbuildinfo
+*.log
+prisma/*.db*
+.tools/
+render-work/
+Muntazir_Motors.zip
+optix7cache.db

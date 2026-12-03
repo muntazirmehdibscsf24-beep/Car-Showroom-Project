@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "paint": {
+    "metalness": 0.55,
+    "roughness": 0.25,
+    "clearcoat": 0.95,
+    "clearcoatRoughness": 0.12
+  },
+  "stage": {
+    "floorSize": 30,
+    "floorColor": "#382820",
+    "floorRoughness": 0.38,
+    "floorMetalness": 0.18,
+    "wallColor": "#1C1511",
+    "bronze": "#B58B60"
+  },
+  "environment": {
+    "studio": 0.8,
+    "daylight": 1.1,
+    "night": 0.3
+  },
+  "hdri": "/environments/studio-small-03.hdr",
+  "bakedStage": {
+    "aoMap": "/renders/stage/ao.png",
+    "size": 30,
+    "excludesVehicle": true
+  }
+}

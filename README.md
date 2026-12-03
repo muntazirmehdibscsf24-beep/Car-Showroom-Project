@@ -63,8 +63,6 @@ npm run check:hybrid
 npm run build
 ```
 
-The showroom check writes demo workflow records to the configured database. Use a development database when running it.
-
 ## Project layout
 
 | Path | Contents |

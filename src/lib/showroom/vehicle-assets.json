@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "researchedAt": "2026-12-03",
+  "assets": [
+    {
+      "id": "corolla-2014",
+      "catalogSlug": "corolla-grande",
+      "manufacturer": "Toyota",
+      "model": "Corolla",
+      "year": 2014,
+      "label": "Toyota Corolla 2014 reference",
+      "mode": "native",
+      "status": "reference",
+      "sourceUrl": "https://github.com/vevalabs/openx-assets/releases/tag/20261015",
+      "sourceId": "openx-assets/20261015/toyota_corolla_2014",
+      "license": "MPL-2.0 AND CC-BY-4.0",
+      "licenseUrl": "/models/corolla-2014/CREDITS.md",
+      "attribution": "Armored Wave (original); Dogan Ulus / OpenX Assets (adaptation)",
+      "attributionRequirements": "Retain credits and license texts; identify runtime modifications; provide corresponding Blender source under MPL-2.0.",
+      "url": "/models/corolla-2014/model.glb",
+      "format": "GLB",
+      "sizeBytes": 1286064,
+      "sha256": "0ed1a4aa573470938abe8d774ff3101c1c50c058a4cf75e0344b9d20dc51ecb9",
+      "materials": [
+        "Black_Matte",
+        "Body",
+        "Black_Plastic",
+        "Body_Glass",
+        "Chrome_Satin",
+        "Grey_Plastic",
+        "Headliner",
+        "Chrome",
+        "Mirror_Glass",
+        "White_Plastic",
+        "License_Plate_White",
+        "License_Plate_Blue",
+        "License_Plate_Black",
+        "Lamp_Red",
+        "Lamp_White",
+        "Lamp_Amber",
+        "Brake_Disc",
+        "Rim",
+        "Tire",
+        "Reflector",
+        "Lens_Clear",
+        "Reflector_Red",
+        "Seat_Fabric"
+      ],
+      "interior": "limited",
+      "movableComponents": [
+        "frontLeftDoor",
+        "rearLeftDoor",
+        "frontRightDoor",
+        "rearRightDoor",
+        "bonnet",
+        "boot"
+      ],
+      "animationSupport": "Runtime quaternion tracks on inspected source hinge groups; no embedded clips.",
+      "specifications": {
+        "status": "unverified",
+        "note": "Geometry depicts 2014 Corolla; Pakistan Grande trim, equipment and catalog specifications are separate."
+      },
+      "thumbnail": "/vehicles/corolla.jpg",
+      "thumbnailNote": "Catalog photograph; not a render of the 2014 asset.",
+      "limitations": "Medium-detail simulation model, not manufacturer CAD. Limited cabin, engine bay and underbody. Grande trim differs.",
+      "rotationY": -1.5707963267948966,
+      "hinges": [
+        {
+          "key": "frontLeftDoor",
+          "node": "Grp_Door_Left_0",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "angle": -1.05
+        },
+        {
+          "key": "rearLeftDoor",
+          "node": "Grp_Door_Left_1",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "angle": -1.05
+        },
+        {
+          "key": "frontRightDoor",
+          "node": "Grp_Door_Right_0",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "angle": 1.05
+        },
+        {
+          "key": "rearRightDoor",
+          "node": "Grp_Door_Right_1",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "angle": 1.05
+        },
+        {
+          "key": "bonnet",
+          "node": "Grp_Door_Front_0",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "angle": 0.9
+        },
+        {
+          "key": "boot",
+          "node": "Grp_Door_Rear_0",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "angle": -0.9
+        }
+      ],
+      "clips": {},
+      "rearLabel": "Boot",
+      "paintMaterials": [
+        "Body"
+      ],
+      "glassMaterials": [
+        "Body_Glass",
+        "Lens_Clear"
+      ],
+      "partNodes": {
+        "Grp_Door_Left_0": "frontLeftDoor",
+        "Grp_Door_Left_1": "rearLeftDoor",
+        "Grp_Door_Right_0": "frontRightDoor",
+        "Grp_Door_Right_1": "rearRightDoor",
+        "Grp_Door_Front_0": "bonnet",
+        "Grp_Door_Rear_0": "boot"
+      },
+      "steeringNode": "Grp_Steering_Wheel",
+      "eyepointNode": "Grp_Eyepoint_0",
+      "triangles": 44676
+    },
+    {
+      "id": "663a6ab1ca4248acb3d0468cb23ad52b",
+      "catalogSlug": "fortuner",
+      "manufacturer": "Toyota",
+      "model": "Fortuner",
+      "year": 2015,
+      "label": "2015 Toyota Fortuner",
+      "mode": "embed",
+      "status": "hosted-reference",
+      "sourceId": "663a6ab1ca4248acb3d0468cb23ad52b",
+      "sourceUrl": "https://sketchfab.com/3d-models/663a6ab1ca4248acb3d0468cb23ad52b",
+      "license": "CC-BY-4.0 (publisher declaration)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "emperator biker (model/textures); BHP3D (export/edit)",
+      "attributionRequirements": "Credit author, source and license. Hosted reference only; original rights chain not independently verified.",
+      "url": "https://sketchfab.com/models/663a6ab1ca4248acb3d0468cb23ad52b/embed",
+      "format": "Hosted viewer; downloadable glTF/GLB requires authenticated API",
+      "sizeBytes": null,
+      "materials": null,
+      "interior": "unverified",
+      "movableComponents": [],
+      "animationSupport": "0 publisher clips; component targets and pivots uninspected. Use viewer controls only.",
+      "specifications": {
+        "status": "unverified",
+        "note": "Year, market and trim differ from Pakistan catalog. Confirm with dealership."
+      },
+      "thumbnail": "https://media.sketchfab.com/models/663a6ab1ca4248acb3d0468cb23ad52b/thumbnails/4abc06d03e874182b3a19ba6a7fcf095/10c5c6704cb24882aa54b05f3f680d09.jpeg",
+      "limitations": "Hosted orbit, zoom and pan. Custom paint, individual doors, cabin camera, lamps, environment and part focus unavailable until licensed geometry is downloaded and inspected.",
+      "provenanceNote": "**NoAI: This model may not be used in datasets for, in the development of, or as inputs to generative AI programs.**\n\n2015 Toyota Fortuner exported from a GTA SA mod.\n\nCredits:emperator biker: model and textures and BHP3D: exporting, model and texture editing.\n\nAbout car: The Toyota Fortuner, also known as the Toyota SW4, is a mid-size SUV manufactured by the Japanese automaker Toyota since 2004. Built on the Hilux pickup truck platform, it features two/three rows of seats and is available in either rear-wheel drive or four-wheel drive configuration. It is a part of Toyota's IMV project for emerging markets, which also includes the Hilux and the Innova.\n\nTaken from Wikipedia",
+      "triangles": 378281
+    },
+    {
+      "id": "8fa01c20d1204cbd8a39ed77d8f1f7fe",
+      "catalogSlug": "yaris",
+      "manufacturer": "Toyota",
+      "model": "Yaris 1.5 VX CVT",
+      "year": 2018,
+      "label": "2018 Toyota Yaris 1.5 VX CVT",
+      "mode": "embed",
+      "status": "hosted-reference",
+      "sourceId": "8fa01c20d1204cbd8a39ed77d8f1f7fe",
+      "sourceUrl": "https://sketchfab.com/3d-models/8fa01c20d1204cbd8a39ed77d8f1f7fe",
+      "license": "CC-BY-4.0 (publisher declaration)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Palma123 JAAT",
+      "attributionRequirements": "Credit author, source and license. Hosted reference only; original rights chain not independently verified.",
+      "url": "https://sketchfab.com/models/8fa01c20d1204cbd8a39ed77d8f1f7fe/embed",
+      "format": "Hosted viewer; downloadable glTF/GLB requires authenticated API",
+      "sizeBytes": null,
+      "materials": null,
+      "interior": "unverified",
+      "movableComponents": [],
+      "animationSupport": "0 publisher clips; component targets and pivots uninspected. Use viewer controls only.",
+      "specifications": {
+        "status": "unverified",
+        "note": "Year, market and trim differ from Pakistan catalog. Confirm with dealership."
+      },
+      "thumbnail": "https://media.sketchfab.com/models/8fa01c20d1204cbd8a39ed77d8f1f7fe/thumbnails/211cab478a614532ab7715c52aaeff4e/b12492938fc24336afd1b22fe988e442.jpeg",
+      "limitations": "Hosted orbit, zoom and pan. Custom paint, individual doors, cabin camera, lamps, environment and part focus unavailable until licensed geometry is downloaded and inspected.",
+      "provenanceNote": "The third-generation Vios (designated XP150) for the Asian market was unveiled on 25 March 2013 at the 34th Bangkok International Motor Show in Thailand. Its design was previewed by the Dear Qin sedan concept that was first displayed at the April 2012 Auto China. Toyota aimed to designate the third-generation Vios as a global model, for markets outside of Asia. The car was sold in Thailand shortly after, and from the second quarter in Asia. The exterior was enlarged over the front and rear sections and its styling outline was later followed by the XP150 series Yaris hatchback for the Southeast Asian market. The instrument cluster position is no longer mounted on the centre of the dashboard.\n\nSource: Wikipedia",
+      "triangles": 821692
+    },
+    {
+      "id": "04ae6d8e07e84f55a9e1d7e3261be171",
+      "catalogSlug": "hilux-revo",
+      "manufacturer": "Toyota",
+      "model": "Hilux Revo Prerunner",
+      "year": 2021,
+      "label": "Toyota Hilux Revo Prerunner 2021",
+      "mode": "embed",
+      "status": "hosted-reference",
+      "sourceId": "04ae6d8e07e84f55a9e1d7e3261be171",
+      "sourceUrl": "https://sketchfab.com/3d-models/04ae6d8e07e84f55a9e1d7e3261be171",
+      "license": "CC-BY-4.0 (publisher declaration)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Asadawut.Kaewma",
+      "attributionRequirements": "Credit author, source and license. Hosted reference only; original rights chain not independently verified.",
+      "url": "https://sketchfab.com/models/04ae6d8e07e84f55a9e1d7e3261be171/embed",
+      "format": "Hosted viewer; downloadable glTF/GLB requires authenticated API",
+      "sizeBytes": null,
+      "materials": null,
+      "interior": "unverified",
+      "movableComponents": [],
+      "animationSupport": "1 publisher clips; component targets and pivots uninspected. Use viewer controls only.",
+      "specifications": {
+        "status": "unverified",
+        "note": "Year, market and trim differ from Pakistan catalog. Confirm with dealership."
+      },
+      "thumbnail": "https://media.sketchfab.com/models/04ae6d8e07e84f55a9e1d7e3261be171/thumbnails/ff05c4af2b484cb1bcca9fa2b000b9f4/6d98ff64395b412f89e7972ab888bc8a.jpeg",
+      "limitations": "Hosted orbit, zoom and pan. Custom paint, individual doors, cabin camera, lamps, environment and part focus unavailable until licensed geometry is downloaded and inspected.",
+      "provenanceNote": "Toyota Hilux Revo Prerunner 2021 Model from Toyota India Website\nYou can follow me in another platform by the link below https://www.facebook.com/ArmgarageTH",
+      "triangles": 1168545
+    },
+    {
+      "id": "corolla-cross-pending",
+      "catalogSlug": "corolla-cross-hybrid",
+      "manufacturer": "Toyota",
+      "model": "Corolla Cross Hybrid",
+      "year": null,
+      "label": "Corolla Cross Hybrid",
+      "mode": "unavailable",
+      "status": "license-required",
+      "sourceUrl": "https://www.cgtrader.com/3d-models/car/suv/toyota-corolla-cross-2026",
+      "sourceId": "cgtrader/toyota-corolla-cross-2026",
+      "license": "Not acquired; listing terms require review",
+      "licenseUrl": "https://www.cgtrader.com/pages/terms-and-conditions",
+      "attribution": "SQUIR (candidate listing)",
+      "attributionRequirements": "Obtain commercial web visualization and asset delivery rights before integration.",
+      "url": null,
+      "format": "Candidate FBX / OBJ / BLEND",
+      "sizeBytes": null,
+      "materials": null,
+      "interior": "unverified",
+      "movableComponents": [],
+      "animationSupport": "Unverified",
+      "specifications": {
+        "status": "unverified",
+        "note": "Candidate 2026 model may differ from Pakistan Hybrid."
+      },
+      "thumbnail": "/vehicles/corolla-cross.jpg",
+      "limitations": "No approved 3D asset. Catalog photos and booking remain available. Noncommercial Sketchfab alternative rejected."
+    }
+  ]
+}

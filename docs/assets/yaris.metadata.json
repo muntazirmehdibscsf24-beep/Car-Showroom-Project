@@ -1,0 +1,182 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "22a2f677efad4d7bbca5ad45f9b5868e",
+      "name": "Cars & Vehicles",
+      "slug": "cars-vehicles",
+      "uri": "https://api.sketchfab.com/v3/categories/22a2f677efad4d7bbca5ad45f9b5868e",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/45dd0cc0860ac57fcd63bde1cc3f2b7c-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/22a2f677efad4d7bbca5ad45f9b5868e/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/22a2f677efad4d7bbca5ad45f9b5868e/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 2,
+  "createdAt": "2025-02-05T13:03:50.488184",
+  "embedUrl": "https://sketchfab.com/models/8fa01c20d1204cbd8a39ed77d8f1f7fe/embed",
+  "faceCount": 821692,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 20,
+  "name": "2018 Toyota Yaris 1.5 VX CVT",
+  "publishedAt": "2025-02-05T13:09:54.861414",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "toyota",
+      "slug": "toyota",
+      "uri": "https://api.sketchfab.com/v3/tags/toyota"
+    },
+    {
+      "name": "yaris",
+      "slug": "yaris",
+      "uri": "https://api.sketchfab.com/v3/tags/yaris"
+    },
+    {
+      "name": "vx",
+      "slug": "vx",
+      "uri": "https://api.sketchfab.com/v3/tags/vx"
+    },
+    {
+      "name": "ativ",
+      "slug": "ativ",
+      "uri": "https://api.sketchfab.com/v3/tags/ativ"
+    },
+    {
+      "name": "cvt",
+      "slug": "cvt",
+      "uri": "https://api.sketchfab.com/v3/tags/cvt"
+    },
+    {
+      "name": "vios",
+      "slug": "vios",
+      "uri": "https://api.sketchfab.com/v3/tags/vios"
+    },
+    {
+      "name": "xp150",
+      "slug": "xp150",
+      "uri": "https://api.sketchfab.com/v3/tags/xp150"
+    },
+    {
+      "name": "2nr",
+      "slug": "2nr",
+      "uri": "https://api.sketchfab.com/v3/tags/2nr"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "ffc8fd71e6ee4c1ba5fd866d3e0c7333",
+        "width": 64,
+        "height": 36,
+        "size": 1127,
+        "url": "https://media.sketchfab.com/models/8fa01c20d1204cbd8a39ed77d8f1f7fe/thumbnails/211cab478a614532ab7715c52aaeff4e/dd3247e1cc4f4beaad3a5c75451b1fb6.jpeg"
+      },
+      {
+        "uid": "bc3382184d664b6bb8b762e4008ab1e3",
+        "width": 256,
+        "height": 144,
+        "size": 4300,
+        "url": "https://media.sketchfab.com/models/8fa01c20d1204cbd8a39ed77d8f1f7fe/thumbnails/211cab478a614532ab7715c52aaeff4e/5ab7127f6c8a45688100bd7c3a0ea92b.jpeg"
+      },
+      {
+        "uid": "aa7ada94efca40b8b4e394a66bd044b4",
+        "width": 720,
+        "height": 405,
+        "size": 18747,
+        "url": "https://media.sketchfab.com/models/8fa01c20d1204cbd8a39ed77d8f1f7fe/thumbnails/211cab478a614532ab7715c52aaeff4e/80c7e6a166ef4b03a70494d8429a15a9.jpeg"
+      },
+      {
+        "uid": "c0c25eb9c76a4423be4db937af0bbf3f",
+        "width": 1024,
+        "height": 576,
+        "size": 30855,
+        "url": "https://media.sketchfab.com/models/8fa01c20d1204cbd8a39ed77d8f1f7fe/thumbnails/211cab478a614532ab7715c52aaeff4e/6c8ef1abd3b041688c4377c18fed184a.jpeg"
+      },
+      {
+        "uid": "35e467c7eb3f44bd99d44878b25af24b",
+        "width": 1920,
+        "height": 1080,
+        "size": 85858,
+        "url": "https://media.sketchfab.com/models/8fa01c20d1204cbd8a39ed77d8f1f7fe/thumbnails/211cab478a614532ab7715c52aaeff4e/b12492938fc24336afd1b22fe988e442.jpeg"
+      }
+    ]
+  },
+  "uid": "8fa01c20d1204cbd8a39ed77d8f1f7fe",
+  "uri": "https://api.sketchfab.com/v3/models/8fa01c20d1204cbd8a39ed77d8f1f7fe",
+  "user": {
+    "uid": "822b68bfaddb463588436053fb58ffaa",
+    "username": "palma123.jaat",
+    "displayName": "Palma123 JAAT",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/palma123.jaat",
+    "avatar": {
+      "uid": "67dbbf1fdf4b457ba2367784bf14fe9b",
+      "uri": "https://api.sketchfab.com/v3/avatars/67dbbf1fdf4b457ba2367784bf14fe9b",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 13679,
+          "url": "https://media.sketchfab.com/avatars/67dbbf1fdf4b457ba2367784bf14fe9b/c574ed1cd14c40b79e06c0376bcc3ec4.png"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 11551,
+          "url": "https://media.sketchfab.com/avatars/67dbbf1fdf4b457ba2367784bf14fe9b/eab8d670b94b49f79fe356a5734b7b22.png"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 4100,
+          "url": "https://media.sketchfab.com/avatars/67dbbf1fdf4b457ba2367784bf14fe9b/c6321062e6124d36a5ddb15e6c3b0416.png"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 2070,
+          "url": "https://media.sketchfab.com/avatars/67dbbf1fdf4b457ba2367784bf14fe9b/b033d0771b8a43db9151eda8bf58a6db.png"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/822b68bfaddb463588436053fb58ffaa"
+  },
+  "vertexCount": 443311,
+  "viewCount": 2701,
+  "viewerUrl": "https://sketchfab.com/3d-models/2018-toyota-yaris-15-vx-cvt-8fa01c20d1204cbd8a39ed77d8f1f7fe",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "The third-generation Vios (designated XP150) for the Asian market was unveiled on 25 March 2013 at the 34th Bangkok International Motor Show in Thailand. Its design was previewed by the Dear Qin sedan concept that was first displayed at the April 2012 Auto China. Toyota aimed to designate the third-generation Vios as a global model, for markets outside of Asia. The car was sold in Thailand shortly after, and from the second quarter in Asia. The exterior was enlarged over the front and rear sections and its styling outline was later followed by the XP150 series Yaris hatchback for the Southeast Asian market. The instrument cluster position is no longer mounted on the centre of the dashboard.\n\nSource: Wikipedia",
+  "price": null,
+  "downloadCount": 779,
+  "editorUrl": "https://sketchfab.com/models/8fa01c20d1204cbd8a39ed77d8f1f7fe/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2025-02-05T13:09:54.958997",
+  "pbrType": "metalness",
+  "textureCount": 30,
+  "materialCount": 70
+}

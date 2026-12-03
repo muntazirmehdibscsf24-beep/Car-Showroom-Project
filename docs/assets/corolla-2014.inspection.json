@@ -1,0 +1,1354 @@
+{
+  "id": "corolla-2014",
+  "sizeBytes": 1286064,
+  "sha256": "0ed1a4aa573470938abe8d774ff3101c1c50c058a4cf75e0344b9d20dc51ecb9",
+  "triangles": 44676,
+  "generator": "Khronos glTF Blender I/O v5.2.40",
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "Door_Front_0"
+    },
+    {
+      "children": [
+        0
+      ],
+      "name": "Grp_Door_Front_0",
+      "rotation": [
+        0.7071068286895752,
+        0,
+        0,
+        0.7071068286895752
+      ],
+      "translation": [
+        1.1752499341964722,
+        1.0180203914642334,
+        0
+      ]
+    },
+    {
+      "mesh": 1,
+      "name": "Door_Left_0"
+    },
+    {
+      "name": "Grp_Mirror_Side_View_Left_0",
+      "rotation": [
+        -0.008215843699872494,
+        -0.9836816787719727,
+        0.0015010770875960588,
+        0.17972369492053986
+      ],
+      "translation": [
+        -0.03813754767179489,
+        0.001373723498545587,
+        -0.08798277378082275
+      ]
+    },
+    {
+      "mesh": 2,
+      "name": "Mirror_Side_Left_0"
+    },
+    {
+      "children": [
+        3,
+        4
+      ],
+      "name": "Grp_Mirror_Side_Joint_Left_0",
+      "translation": [
+        0,
+        0,
+        -0.029999971389770508
+      ]
+    },
+    {
+      "children": [
+        5
+      ],
+      "name": "Grp_Mirror_Side_Mounting_Left_0",
+      "rotation": [
+        0,
+        0,
+        1,
+        7.549790126404332e-8
+      ],
+      "translation": [
+        0.2689213454723358,
+        -0.22530968487262726,
+        0.09596079587936401
+      ]
+    },
+    {
+      "children": [
+        2,
+        6
+      ],
+      "name": "Grp_Door_Left_0",
+      "rotation": [
+        0,
+        0,
+        -1,
+        7.549790126404332e-8
+      ],
+      "translation": [
+        1.0050023794174194,
+        0.8298041820526123,
+        -0.9270283579826355
+      ]
+    },
+    {
+      "mesh": 3,
+      "name": "Door_Left_1"
+    },
+    {
+      "children": [
+        8
+      ],
+      "name": "Grp_Door_Left_1",
+      "rotation": [
+        0,
+        0,
+        -1,
+        7.549790126404332e-8
+      ],
+      "translation": [
+        -0.15311148762702942,
+        0.8298933506011963,
+        -0.9037383198738098
+      ]
+    },
+    {
+      "mesh": 4,
+      "name": "Door_Rear_0"
+    },
+    {
+      "children": [
+        10
+      ],
+      "name": "Grp_Door_Rear_0",
+      "rotation": [
+        0,
+        -0.7071068286895752,
+        0.7071068286895752,
+        5.338509012631221e-8
+      ],
+      "translation": [
+        -1.8057667016983032,
+        1.0905016660690308,
+        0
+      ]
+    },
+    {
+      "mesh": 5,
+      "name": "Door_Right_0"
+    },
+    {
+      "name": "Grp_Mirror_Side_View_Right_0",
+      "rotation": [
+        0.0082157664000988,
+        0.9836816787719727,
+        0.001501062884926796,
+        0.17972369492053986
+      ],
+      "translation": [
+        -0.03773432970046997,
+        0.001357436180114746,
+        0.08815233409404755
+      ]
+    },
+    {
+      "mesh": 6,
+      "name": "Mirror_Side_Right_0"
+    },
+    {
+      "children": [
+        13,
+        14
+      ],
+      "name": "Grp_Mirror_Side_Joint_Right_0",
+      "translation": [
+        0,
+        0,
+        0.029999971389770508
+      ]
+    },
+    {
+      "children": [
+        15
+      ],
+      "name": "Grp_Mirror_Side_Mounting_Right_0",
+      "rotation": [
+        0,
+        1,
+        0,
+        7.549790126404332e-8
+      ],
+      "translation": [
+        0.2689213752746582,
+        0.2253096103668213,
+        0.09491658955812454
+      ]
+    },
+    {
+      "children": [
+        12,
+        16
+      ],
+      "name": "Grp_Door_Right_0",
+      "rotation": [
+        0,
+        -1,
+        0,
+        7.549790126404332e-8
+      ],
+      "translation": [
+        1.0050020217895508,
+        0.8298041820526123,
+        0.925984263420105
+      ]
+    },
+    {
+      "mesh": 7,
+      "name": "Door_Right_1"
+    },
+    {
+      "children": [
+        18
+      ],
+      "name": "Grp_Door_Right_1",
+      "rotation": [
+        0,
+        -1,
+        0,
+        7.549790126404332e-8
+      ],
+      "translation": [
+        -0.15311174094676971,
+        0.8298933506011963,
+        0.9037379622459412
+      ]
+    },
+    {
+      "mesh": 8,
+      "name": "License_Plate_0"
+    },
+    {
+      "children": [
+        20
+      ],
+      "name": "Grp_License_Plate_0",
+      "rotation": [
+        0,
+        0,
+        0.04757724329829216,
+        0.9988675713539124
+      ],
+      "translation": [
+        2.302349090576172,
+        0.4653419256210327,
+        0
+      ]
+    },
+    {
+      "mesh": 9,
+      "name": "License_Plate_1"
+    },
+    {
+      "children": [
+        22
+      ],
+      "name": "Grp_License_Plate_1",
+      "rotation": [
+        -0.10160408169031143,
+        -0.9948249459266663,
+        0,
+        6.680689921267913e-7
+      ],
+      "translation": [
+        -2.2507662773132324,
+        0.7945953607559204,
+        0
+      ]
+    },
+    {
+      "mesh": 10,
+      "name": "Light_Brake_Center_0"
+    },
+    {
+      "children": [
+        24
+      ],
+      "name": "Grp_Light_Brake_Center_0",
+      "rotation": [
+        0,
+        1,
+        0,
+        7.549790126404332e-8
+      ],
+      "translation": [
+        -1.2536303997039795,
+        1.3325002193450928,
+        0
+      ]
+    },
+    {
+      "mesh": 11,
+      "name": "Light_Brake_Left_0"
+    },
+    {
+      "children": [
+        26
+      ],
+      "name": "Grp_Light_Brake_Left_0",
+      "rotation": [
+        0,
+        -1,
+        0,
+        7.549790126404332e-8
+      ],
+      "translation": [
+        -1.9619722366333008,
+        0.8900133371353149,
+        -0.7131010890007019
+      ]
+    },
+    {
+      "mesh": 12,
+      "name": "Light_Brake_Right_0"
+    },
+    {
+      "children": [
+        28
+      ],
+      "name": "Grp_Light_Brake_Right_0",
+      "rotation": [
+        0,
+        -1,
+        0,
+        7.549790126404332e-8
+      ],
+      "translation": [
+        -1.9619724750518799,
+        0.8900133371353149,
+        0.7131000757217407
+      ]
+    },
+    {
+      "mesh": 13,
+      "name": "Light_Day_Left_0"
+    },
+    {
+      "children": [
+        30
+      ],
+      "name": "Grp_Light_Day_Left_0",
+      "translation": [
+        2.0833206176757812,
+        0.744976282119751,
+        -0.44489139318466187
+      ]
+    },
+    {
+      "mesh": 14,
+      "name": "Light_Day_Right_0"
+    },
+    {
+      "children": [
+        32
+      ],
+      "name": "Grp_Light_Day_Right_0",
+      "translation": [
+        2.083320379257202,
+        0.744976282119751,
+        0.4448919892311096
+      ]
+    },
+    {
+      "mesh": 15,
+      "name": "Light_Fog_Left_0"
+    },
+    {
+      "children": [
+        34
+      ],
+      "name": "Grp_Light_Fog_Left_0",
+      "translation": [
+        1.8746745586395264,
+        0.3722156882286072,
+        -0.7380285263061523
+      ]
+    },
+    {
+      "mesh": 16,
+      "name": "Light_Fog_Left_1"
+    },
+    {
+      "children": [
+        36
+      ],
+      "name": "Grp_Light_Fog_Left_1",
+      "rotation": [
+        0,
+        -1,
+        0,
+        7.549790126404332e-8
+      ],
+      "translation": [
+        -2.158938407897949,
+        0.859667181968689,
+        -0.47621721029281616
+      ]
+    },
+    {
+      "mesh": 17,
+      "name": "Light_Fog_Right_0"
+    },
+    {
+      "children": [
+        38
+      ],
+      "name": "Grp_Light_Fog_Right_0",
+      "translation": [
+        1.8746743202209473,
+        0.3722156882286072,
+        0.7380290031433105
+      ]
+    },
+    {
+      "mesh": 18,
+      "name": "Light_High_Beam_Left_0"
+    },
+    {
+      "children": [
+        40
+      ],
+      "name": "Grp_Light_High_Beam_Left_0",
+      "translation": [
+        1.9683640003204346,
+        0.7210265398025513,
+        -0.554667055606842
+      ]
+    },
+    {
+      "mesh": 19,
+      "name": "Light_High_Beam_Right_0"
+    },
+    {
+      "children": [
+        42
+      ],
+      "name": "Grp_Light_High_Beam_Right_0",
+      "translation": [
+        1.9683637619018555,
+        0.721026599407196,
+        0.5546674728393555
+      ]
+    },
+    {
+      "mesh": 20,
+      "name": "Light_Indicator_Left_0"
+    },
+    {
+      "children": [
+        44
+      ],
+      "name": "Grp_Light_Indicator_Left_0",
+      "translation": [
+        2.103348731994629,
+        0.6838233470916748,
+        -0.4839804172515869
+      ]
+    },
+    {
+      "mesh": 21,
+      "name": "Light_Indicator_Left_1"
+    },
+    {
+      "children": [
+        46
+      ],
+      "name": "Grp_Light_Indicator_Left_1",
+      "rotation": [
+        0,
+        0.7071066498756409,
+        0,
+        0.70710688829422
+      ],
+      "translation": [
+        0.702812910079956,
+        1.0349905490875244,
+        -1.0405685901641846
+      ]
+    },
+    {
+      "mesh": 22,
+      "name": "Light_Indicator_Left_2"
+    },
+    {
+      "children": [
+        48
+      ],
+      "name": "Grp_Light_Indicator_Left_2",
+      "rotation": [
+        0,
+        -1,
+        0,
+        7.549790126404332e-8
+      ],
+      "translation": [
+        -1.9864890575408936,
+        0.9265167713165283,
+        -0.7217669486999512
+      ]
+    },
+    {
+      "mesh": 23,
+      "name": "Light_Indicator_Right_0"
+    },
+    {
+      "children": [
+        50
+      ],
+      "name": "Grp_Light_Indicator_Right_0",
+      "translation": [
+        2.10334849357605,
+        0.6838233470916748,
+        0.4839809834957123
+      ]
+    },
+    {
+      "mesh": 24,
+      "name": "Light_Indicator_Right_1"
+    },
+    {
+      "children": [
+        52
+      ],
+      "name": "Grp_Light_Indicator_Right_1",
+      "rotation": [
+        0,
+        -0.7071066498756409,
+        0,
+        0.70710688829422
+      ],
+      "translation": [
+        0.7028125524520874,
+        1.0349905490875244,
+        1.0405685901641846
+      ]
+    },
+    {
+      "mesh": 25,
+      "name": "Light_Indicator_Right_2"
+    },
+    {
+      "children": [
+        54
+      ],
+      "name": "Grp_Light_Indicator_Right_2",
+      "rotation": [
+        0,
+        -1,
+        0,
+        7.549790126404332e-8
+      ],
+      "translation": [
+        -1.9864894151687622,
+        0.9265167713165283,
+        0.7217658758163452
+      ]
+    },
+    {
+      "mesh": 26,
+      "name": "Light_License_Plate_0"
+    },
+    {
+      "children": [
+        56
+      ],
+      "name": "Grp_Light_License_Plate_0",
+      "rotation": [
+        0,
+        1,
+        0,
+        7.549790126404332e-8
+      ],
+      "translation": [
+        -2.2200074195861816,
+        0.8974999785423279,
+        0.14000000059604645
+      ]
+    },
+    {
+      "mesh": 27,
+      "name": "Light_License_Plate_1"
+    },
+    {
+      "children": [
+        58
+      ],
+      "name": "Grp_Light_License_Plate_1",
+      "rotation": [
+        0,
+        1,
+        0,
+        7.549790126404332e-8
+      ],
+      "translation": [
+        -2.2200074195861816,
+        0.8974999785423279,
+        -0.14000000059604645
+      ]
+    },
+    {
+      "mesh": 28,
+      "name": "Light_Low_Beam_Left_0"
+    },
+    {
+      "children": [
+        60
+      ],
+      "name": "Grp_Light_Low_Beam_Left_0",
+      "translation": [
+        1.82034432888031,
+        0.7432851791381836,
+        -0.6965941786766052
+      ]
+    },
+    {
+      "mesh": 29,
+      "name": "Light_Low_Beam_Right_0"
+    },
+    {
+      "children": [
+        62
+      ],
+      "name": "Grp_Light_Low_Beam_Right_0",
+      "translation": [
+        1.8203439712524414,
+        0.7432852387428284,
+        0.6965946555137634
+      ]
+    },
+    {
+      "mesh": 30,
+      "name": "Light_Reverse_Left_0"
+    },
+    {
+      "children": [
+        64
+      ],
+      "name": "Grp_Light_Reverse_Left_0",
+      "rotation": [
+        0,
+        -1,
+        0,
+        7.549790126404332e-8
+      ],
+      "translation": [
+        -2.152970314025879,
+        0.903632402420044,
+        -0.4784757196903229
+      ]
+    },
+    {
+      "mesh": 31,
+      "name": "Light_Reverse_Right_0"
+    },
+    {
+      "children": [
+        66
+      ],
+      "name": "Grp_Light_Reverse_Right_0",
+      "rotation": [
+        0,
+        -1,
+        0,
+        7.549790126404332e-8
+      ],
+      "translation": [
+        -2.152970314025879,
+        0.903632402420044,
+        0.47847458720207214
+      ]
+    },
+    {
+      "mesh": 32,
+      "name": "Light_Tail_Left_0"
+    },
+    {
+      "children": [
+        68
+      ],
+      "name": "Grp_Light_Tail_Left_0",
+      "rotation": [
+        0,
+        -1,
+        0,
+        7.549790126404332e-8
+      ],
+      "translation": [
+        -1.9619722366333008,
+        0.8900133371353149,
+        -0.7131010890007019
+      ]
+    },
+    {
+      "mesh": 33,
+      "name": "Light_Tail_Left_1"
+    },
+    {
+      "children": [
+        70
+      ],
+      "name": "Grp_Light_Tail_Left_1",
+      "rotation": [
+        0,
+        -1,
+        0,
+        7.549790126404332e-8
+      ],
+      "translation": [
+        -2.1390023231506348,
+        0.9570024013519287,
+        -0.5073834657669067
+      ]
+    },
+    {
+      "mesh": 34,
+      "name": "Light_Tail_Right_0"
+    },
+    {
+      "children": [
+        72
+      ],
+      "name": "Grp_Light_Tail_Right_0",
+      "rotation": [
+        0,
+        -1,
+        0,
+        7.549790126404332e-8
+      ],
+      "translation": [
+        -1.9619724750518799,
+        0.8900133371353149,
+        0.7131000757217407
+      ]
+    },
+    {
+      "mesh": 35,
+      "name": "Light_Tail_Right_1"
+    },
+    {
+      "children": [
+        74
+      ],
+      "name": "Grp_Light_Tail_Right_1",
+      "rotation": [
+        0,
+        -1,
+        0,
+        7.549790126404332e-8
+      ],
+      "translation": [
+        -2.1390023231506348,
+        0.9570024013519287,
+        0.507382333278656
+      ]
+    },
+    {
+      "name": "Grp_Rear_Axle_Center",
+      "translation": [
+        -1.3719624280929565,
+        0.3280681073665619,
+        0
+      ]
+    },
+    {
+      "name": "Grp_Wheel_Steering_0_0"
+    },
+    {
+      "mesh": 36,
+      "name": "Wheel_0_0"
+    },
+    {
+      "children": [
+        78
+      ],
+      "name": "Grp_Wheel_Steering_Rotating_0_0"
+    },
+    {
+      "children": [
+        77,
+        79
+      ],
+      "name": "Grp_Wheel_0_0",
+      "translation": [
+        1.3280377388000488,
+        0.32806849479675293,
+        0.7571715116500854
+      ]
+    },
+    {
+      "name": "Grp_Wheel_Steering_0_1"
+    },
+    {
+      "mesh": 37,
+      "name": "Wheel_0_1"
+    },
+    {
+      "children": [
+        82
+      ],
+      "name": "Grp_Wheel_Steering_Rotating_0_1"
+    },
+    {
+      "children": [
+        81,
+        83
+      ],
+      "name": "Grp_Wheel_0_1",
+      "translation": [
+        1.3280375003814697,
+        0.3280683755874634,
+        -0.7571716904640198
+      ]
+    },
+    {
+      "name": "Grp_Wheel_Steering_1_0"
+    },
+    {
+      "mesh": 38,
+      "name": "Wheel_1_0"
+    },
+    {
+      "children": [
+        86
+      ],
+      "name": "Grp_Wheel_Steering_Rotating_1_0"
+    },
+    {
+      "children": [
+        85,
+        87
+      ],
+      "name": "Grp_Wheel_1_0",
+      "translation": [
+        -1.371962308883667,
+        0.32806816697120667,
+        0.7571718692779541
+      ]
+    },
+    {
+      "name": "Grp_Wheel_Steering_1_1"
+    },
+    {
+      "mesh": 39,
+      "name": "Wheel_1_1"
+    },
+    {
+      "children": [
+        90
+      ],
+      "name": "Grp_Wheel_Steering_Rotating_1_1"
+    },
+    {
+      "children": [
+        89,
+        91
+      ],
+      "name": "Grp_Wheel_1_1",
+      "translation": [
+        -1.371962547302246,
+        0.3280680477619171,
+        -0.7571713924407959
+      ]
+    },
+    {
+      "children": [
+        1,
+        7,
+        9,
+        11,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61,
+        63,
+        65,
+        67,
+        69,
+        71,
+        73,
+        75,
+        76,
+        80,
+        84,
+        88,
+        92
+      ],
+      "name": "Grp_Exterior_Dynamic"
+    },
+    {
+      "mesh": 40,
+      "name": "Body",
+      "translation": [
+        -0.000507354736328125,
+        0,
+        0
+      ]
+    },
+    {
+      "mesh": 41,
+      "name": "Body_Glass",
+      "translation": [
+        -0.000507354736328125,
+        0,
+        0
+      ]
+    },
+    {
+      "mesh": 42,
+      "name": "Lamp_Housings",
+      "translation": [
+        -0.000507354736328125,
+        0,
+        0
+      ]
+    },
+    {
+      "children": [
+        94,
+        95,
+        96
+      ],
+      "name": "Grp_Exterior_Static"
+    },
+    {
+      "children": [
+        93,
+        97
+      ],
+      "name": "Grp_Exterior"
+    },
+    {
+      "name": "Grp_Eyepoint_0",
+      "translation": [
+        -0.10652362555265427,
+        1.204810619354248,
+        -0.3817415237426758
+      ]
+    },
+    {
+      "mesh": 43,
+      "name": "Steering_Wheel"
+    },
+    {
+      "children": [
+        100
+      ],
+      "name": "Grp_Steering_Wheel",
+      "rotation": [
+        -0.0014503340935334563,
+        0.012153800576925278,
+        -0.11848225444555283,
+        0.9928808212280273
+      ],
+      "translation": [
+        0.5858850479125977,
+        0.8956671953201294,
+        -0.38082438707351685
+      ]
+    },
+    {
+      "children": [
+        99,
+        101
+      ],
+      "name": "Grp_Interior_Dynamic"
+    },
+    {
+      "mesh": 44,
+      "name": "Interior_Static",
+      "translation": [
+        -0.000507354736328125,
+        0,
+        0
+      ]
+    },
+    {
+      "children": [
+        103
+      ],
+      "name": "Grp_Interior_Static"
+    },
+    {
+      "children": [
+        102,
+        104
+      ],
+      "name": "Grp_Interior"
+    },
+    {
+      "children": [
+        98,
+        105
+      ],
+      "name": "Grp_Root"
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "name": "Black_Matte",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.009999999776482582,
+          0.009999999776482582,
+          0.009999999776482582,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.800000011920929
+      }
+    },
+    {
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_specular": {
+          "specularFactor": 0.382477343082428
+        }
+      },
+      "name": "Body",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.5,
+          0.5099999904632568,
+          0.5199999809265137,
+          1
+        ],
+        "roughnessFactor": 0.3499999940395355
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Black_Plastic",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.019999999552965164,
+          0.019999999552965164,
+          0.019999999552965164,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5
+      }
+    },
+    {
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "name": "Body_Glass",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0,
+          0,
+          0,
+          0.20000000298023224
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Chrome_Satin",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.5080180168151855,
+          0.5080180168151855,
+          0.5080180168151855,
+          1
+        ],
+        "roughnessFactor": 0.3681820034980774
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Grey_Plastic",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.05999999865889549,
+          0.05999999865889549,
+          0.05999999865889549,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.699999988079071
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Headliner",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.30000001192092896,
+          0.28999999165534973,
+          0.27000001072883606,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.8999999761581421
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Chrome",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.800000011920929,
+          0.800000011920929,
+          0.800000011920929,
+          1
+        ],
+        "roughnessFactor": 0.11818200349807739
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Mirror_Glass",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8999999761581421,
+          0.8999999761581421,
+          0.8999999761581421,
+          1
+        ],
+        "roughnessFactor": 0
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "White_Plastic",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.800000011920929,
+          0.800000011920929,
+          0.800000011920929,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.4000000059604645
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "License_Plate_White",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8999999761581421,
+          0.8999999761581421,
+          0.8999999761581421,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.4000000059604645
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "License_Plate_Blue",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0,
+          0.07999999821186066,
+          0.6000000238418579,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.4000000059604645
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "License_Plate_Black",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.009999999776482582,
+          0.009999999776482582,
+          0.009999999776482582,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.4000000059604645
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Lamp_Red",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.800000011920929,
+          0,
+          0,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.30000001192092896
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Lamp_White",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.800000011920929,
+          0.800000011920929,
+          0.800000011920929,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.30000001192092896
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Lamp_Amber",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          0.25,
+          0,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.30000001192092896
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Brake_Disc",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.3153130114078522,
+          0.3153130114078522,
+          0.3153130114078522,
+          1
+        ],
+        "roughnessFactor": 0.7227270007133484
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Rim",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.5213729739189148,
+          0.5213729739189148,
+          0.5213729739189148,
+          1
+        ],
+        "metallicFactor": 0.895455002784729,
+        "roughnessFactor": 0.337140828371048
+      }
+    },
+    {
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_specular": {
+          "specularFactor": 0
+        }
+      },
+      "name": "Tire",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.019999999552965164,
+          0.019999999552965164,
+          0.019999999552965164,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.8500000238418579
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Reflector",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.6738460063934326,
+          0.6738460063934326,
+          0.6738460063934326,
+          1
+        ],
+        "metallicFactor": 0.8772730231285095,
+        "roughnessFactor": 0.19781699776649475
+      }
+    },
+    {
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "name": "Lens_Clear",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8999999761581421,
+          0.8999999761581421,
+          0.8999999761581421,
+          0.20000000298023224
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.019999999552965164
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Reflector_Red",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.44999998807907104,
+          0.009999999776482582,
+          0.009999999776482582,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.30000001192092896
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Seat_Fabric",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.029999999329447746,
+          0.029999999329447746,
+          0.029999999329447746,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.8999999761581421
+      }
+    }
+  ],
+  "animations": [],
+  "extensions": [
+    "KHR_materials_specular"
+  ],
+  "textures": []
+}
