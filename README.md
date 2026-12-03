@@ -1,32 +1,36 @@
 # Muntazir Motors
 
-**An interactive Toyota showroom concept for Pakistan, with real-time 3D exploration, vehicle comparison, and simulated reservations.**
+**Muntazir Motors is a full-stack demo of a Toyota dealership in Pakistan. Browse the lineup, explore the Fortuner in 3D, compare vehicles, and book a test drive or simulate a reservation.**
 
-[Showroom screenshots](#showroom-screenshots) · [Features](#features) · [Run locally](#run-locally) · [4K studio renders](#studio-gallery) · [Asset credits](#asset-credits)
+[About the project](#about-the-project) · [Showroom screenshots](#showroom-screenshots) · [Features](#features) · [Run locally](#run-locally) · [4K studio renders](#studio-gallery) · [Asset credits](#asset-credits)
 
 [![Muntazir Motors homepage with a Toyota Fortuner against the bronze-lit showroom](docs/screenshots/homepage.png)](docs/screenshots/homepage.png)
 
-*The storefront pairs an espresso backdrop with bronze accents and ivory typography.*
+*The Fortuner welcomes visitors to the showroom, with direct links to the 3D experience and the vehicle collection.*
+
+## About the project
+
+We built Muntazir Motors around the decisions a buyer makes before visiting a showroom. A visitor can inspect the Fortuner from different angles, compare it with a Hilux Revo, and request a test drive. A signed-in customer can pick a variant, complete a simulated 5% deposit, and track the reservation from their dashboard.
+
+The dealership has its own admin console for updating prices and available stock, reviewing reservations, handling simulated refunds, and managing appointments. The seeded catalog uses Pakistani rupees and illustrative vehicle specifications.
 
 ## Showroom screenshots
 
-| Fortuner in Interactive 3D | Vehicle catalog | Mobile storefront |
+| Fortuner in Interactive 3D | Fortuner model details | Fortuner on mobile |
 | :---: | :---: | :---: |
-| [![Silver 2015 Toyota Fortuner in the live 3D showroom, viewed from the front three-quarter angle](docs/screenshots/fortuner-3d.png)](docs/screenshots/fortuner-3d.png) | [![Desktop Toyota catalog with filters and vehicle cards](docs/screenshots/vehicle-catalog.png)](docs/screenshots/vehicle-catalog.png) | [<img src="docs/screenshots/mobile-homepage.png" width="210" alt="Responsive homepage with a compact navigation menu">](docs/screenshots/mobile-homepage.png) |
-| Orbit the 2015 Fortuner and zoom in on its exterior. | Filter the collection by body style or search by model. | The hero and primary actions adapt to a narrow screen. |
+| [![Silver 2015 Toyota Fortuner in the live 3D showroom, viewed from the front three-quarter angle](docs/screenshots/fortuner-3d.png)](docs/screenshots/fortuner-3d.png) | [![Fortuner detail page showing the demo price, variant selector, finish options, and booking buttons](docs/screenshots/fortuner-details.png)](docs/screenshots/fortuner-details.png) | [<img src="docs/screenshots/mobile-homepage.png" width="210" alt="Responsive homepage with a compact navigation menu">](docs/screenshots/mobile-homepage.png) |
+| Inspect the Fortuner’s exterior from different angles and zoom in on details. | Choose a variant and finish, then compare, reserve, or arrange a test drive. | Open the showroom or browse the collection from a phone. |
 
 The Fortuner reference is hosted on Sketchfab. Model and textures by emperator biker, with export and edits by BHP3D. [Model source](https://sketchfab.com/3d-models/663a6ab1ca4248acb3d0468cb23ad52b) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-
-[See the Corolla’s native 3D controls](docs/screenshots/corolla-interactive.png) for paint, lighting, and movable panels.
 
 ## Features
 
 | Experience | What you can do |
 | --- | --- |
-| **Vehicle catalog** | Search and compare the Corolla Grande, Yaris, Fortuner, Hilux Revo, and Corolla Cross Hybrid. |
-| **Interactive showroom** | Orbit and zoom around the native Corolla model, switch paint and lighting, and open the doors, bonnet, or boot independently. Fortuner, Yaris, and Hilux use opt-in Sketchfab viewers. The Cross uses a photo fallback. |
-| **Customer workflows** | Create an account, reserve a vehicle with a simulated 5% deposit, track orders, and book a test drive or appointment. |
-| **Admin console** | Manage variants, prices, inventory, orders, simulated refunds, and appointments. |
+| **Find a vehicle** | Browse five Toyota models, search by name, or filter by sedan, SUV, pickup, and hybrid. Compare vehicles side by side before opening a model’s detail page. |
+| **Explore the Fortuner** | Switch to **Interactive 3D** and load the hosted 2015 Fortuner reference. Drag to orbit, zoom in on the exterior, or pan for a closer look. Yaris and Hilux also have hosted viewers. The Corolla has a native viewer with paint, lights, and movable panels. The Cross has a photo view. |
+| **Reserve or book a test drive** | Choose a variant, complete the simulated deposit, and follow the order in your customer dashboard. For a test drive, choose a preferred date and check the appointment status in the same dashboard. |
+| **Manage the showroom** | Use the admin console to update variants, prices, and stock, review orders and appointments, and process simulated refunds. |
 
 ## Tech stack
 
@@ -60,8 +64,8 @@ To try the customer or admin workflows, add `SHOWROOM_DEMO_CUSTOMER_PASSWORD` an
 
 ### Try the demo
 
-1. Open the [showroom](http://localhost:3000/showroom?view=toyota), select the Corolla, and switch to **Interactive 3D**. Try a different paint finish and open the bonnet.
-2. Browse the [vehicle catalog](http://localhost:3000/vehicles), open a vehicle, and choose **Compare with the collection** to compare it with another model.
+1. Open the [showroom](http://localhost:3000/showroom?view=toyota), choose **Fortuner** under **Select your Toyota**, and switch to **Interactive 3D**. Select **Load interactive reference**, then drag to orbit or scroll to zoom.
+2. Browse the [vehicle catalog](http://localhost:3000/vehicles), filter by **SUV**, and open the Fortuner. Choose **Compare with the collection** to see how it compares with another model.
 3. Sign in as a customer and choose **Reserve this model**. Confirm the simulated deposit, then open your [dashboard](http://localhost:3000/dashboard) to see the order. You can also request a [test drive](http://localhost:3000/test-drive).
 4. Sign in with your seeded admin account and open the [admin console](http://localhost:3000/admin) to review orders and appointments.
 
@@ -87,11 +91,16 @@ npm run build
 
 ## Studio gallery
 
+<details>
+<summary>Open the 4K Corolla studio render archive</summary>
+
 | Front three-quarter | Rear exterior | Cabin panorama |
 | :---: | :---: | :---: |
 | [![Platinum Pearl Corolla front studio render](public/renders/corolla-2014/hero-preview.jpg)](public/renders/corolla-2014/hero-4k.jpg) | [![Corolla rear exterior studio render](public/renders/corolla-2014/rear-preview.jpg)](public/renders/corolla-2014/rear-4k.jpg) | [![Equirectangular Corolla cabin panorama](public/renders/corolla-2014/cabin-preview.jpg)](public/renders/corolla-2014/cabin-4k.jpg) |
 
 Select any preview to open its full-size 4K Blender Cycles render. The [720p camera film](public/renders/corolla-2014/cinematic.mp4) and [hybrid rendering workflow](docs/assets/HYBRID-RENDERING.md) show how the studio media complements the real-time viewer.
+
+</details>
 
 ## Asset credits
 
