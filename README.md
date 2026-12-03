@@ -2,11 +2,11 @@
 
 **An interactive Toyota showroom concept for Pakistan.** Explore five vehicles, inspect a Corolla reference in 3D, compare variants, and move from browsing to a simulated reservation or test-drive booking.
 
-[Features](#features) · [Studio gallery](#studio-gallery) · [Run locally](#run-locally) · [Asset credits](#asset-credits)
+[Features](#features) · [Studio gallery](#studio-gallery) · [Run locally](#run-locally) · [Try the demo](#try-the-demo) · [Asset credits](#asset-credits)
 
-![Front three-quarter studio render of the Corolla reference in Platinum Pearl](public/renders/corolla-2014/hero-preview.jpg)
+[![Front three-quarter studio render of the Corolla reference in Platinum Pearl](public/renders/corolla-2014/hero-preview.jpg)](public/renders/corolla-2014/hero-4k.jpg)
 
-*Platinum Pearl studio render of the 2014 Corolla reference. [Open the full-size 4K image](public/renders/corolla-2014/hero-4k.jpg).*
+*2014 Corolla reference in Platinum Pearl. Select the image to open the 4K render.*
 
 ## Features
 
@@ -52,6 +52,13 @@ To try the customer or admin workflows, add `SHOWROOM_DEMO_CUSTOMER_PASSWORD` an
 | --- | --- |
 | Customer | `customer@muntazirmotors.pk` |
 | Admin | `admin@muntazirmotors.pk` |
+
+### Try the demo
+
+1. Open the [showroom](http://localhost:3000/showroom), select the Corolla, and switch to **Interactive 3D**. Try a different paint finish and open the bonnet.
+2. Browse the [vehicle catalog](http://localhost:3000/vehicles), open a vehicle, and choose **Compare with the collection** to compare it with another model.
+3. Sign in as a customer and choose **Reserve this model**. Confirm the simulated deposit, then open your [dashboard](http://localhost:3000/dashboard) to see the order. You can also request a [test drive](http://localhost:3000/test-drive).
+4. Sign in with your seeded admin account and open the [admin console](http://localhost:3000/admin) to review orders and appointments.
 
 ### Verification
 
