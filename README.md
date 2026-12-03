@@ -1,12 +1,19 @@
 # Muntazir Motors
 
-**An interactive Toyota showroom concept for Pakistan.** Explore five vehicles, inspect a Corolla reference in 3D, compare variants, and move from browsing to a simulated reservation or test-drive booking.
+**An interactive Toyota showroom concept for Pakistan, with real-time 3D exploration, vehicle comparison, and simulated reservations.**
 
-[Features](#features) · [Studio gallery](#studio-gallery) · [Run locally](#run-locally) · [Try the demo](#try-the-demo) · [Asset credits](#asset-credits)
+[Showroom screenshots](#showroom-screenshots) · [Features](#features) · [Run locally](#run-locally) · [4K studio renders](#studio-gallery) · [Asset credits](#asset-credits)
 
-[![Front three-quarter studio render of the Corolla reference in Platinum Pearl](public/renders/corolla-2014/hero-preview.jpg)](public/renders/corolla-2014/hero-4k.jpg)
+[![Muntazir Motors homepage with a Toyota Fortuner against the bronze-lit showroom](docs/screenshots/homepage.png)](docs/screenshots/homepage.png)
 
-*2014 Corolla reference in Platinum Pearl. Select the image to open the 4K render.*
+*The storefront pairs an espresso backdrop with bronze accents and ivory typography.*
+
+## Showroom screenshots
+
+| Corolla in Interactive 3D | Vehicle catalog | Mobile storefront |
+| :---: | :---: | :---: |
+| [![Corolla model with camera, lighting, paint, and door controls](docs/screenshots/corolla-interactive.png)](docs/screenshots/corolla-interactive.png) | [![Desktop Toyota catalog with filters and vehicle cards](docs/screenshots/vehicle-catalog.png)](docs/screenshots/vehicle-catalog.png) | [<img src="docs/screenshots/mobile-homepage.png" width="210" alt="Responsive homepage with a compact navigation menu">](docs/screenshots/mobile-homepage.png) |
+| Orbit the Corolla and adjust its paint or open its panels. | Filter the collection by body style or search by model. | The hero and primary actions adapt to a narrow screen. |
 
 ## Features
 
@@ -17,15 +24,7 @@
 | **Customer workflows** | Create an account, reserve a vehicle with a simulated 5% deposit, track orders, and book a test drive or appointment. |
 | **Admin console** | Manage variants, prices, inventory, orders, simulated refunds, and appointments. |
 
-## Studio gallery
-
-| Rear exterior | Cabin panorama |
-| --- | --- |
-| [![Rear exterior studio render](public/renders/corolla-2014/rear-preview.jpg)](public/renders/corolla-2014/rear-4k.jpg) | [![Equirectangular cabin panorama preview](public/renders/corolla-2014/cabin-preview.jpg)](public/renders/corolla-2014/cabin-4k.jpg) |
-
-The gallery serves offline Blender Cycles renders, including a 720p [camera film](public/renders/corolla-2014/cinematic.mp4). Interactive mode loads the GLB on demand and renders in the browser using Three.js. See the [hybrid rendering workflow](docs/assets/HYBRID-RENDERING.md) for the media pipeline.
-
-## Stack
+## Tech stack
 
 | Layer | Tools |
 | --- | --- |
@@ -35,9 +34,11 @@ The gallery serves offline Blender Cycles renders, including a 720p [camera film
 
 ## Run locally
 
-Requires Node.js **20.19+** and npm. From the repository root, run the following in PowerShell. On macOS or Linux, use `cp .env.example .env` for the first step.
+Requires Node.js **20.19+** and npm. Run the following in PowerShell. On macOS or Linux, use `cp .env.example .env` in place of `Copy-Item .env.example .env`.
 
 ```powershell
+git clone https://github.com/muntazirmehdibscsf24-beep/Car-Showroom-Project.git
+cd Car-Showroom-Project
 Copy-Item .env.example .env
 npm ci
 npm run db:setup
@@ -55,7 +56,7 @@ To try the customer or admin workflows, add `SHOWROOM_DEMO_CUSTOMER_PASSWORD` an
 
 ### Try the demo
 
-1. Open the [showroom](http://localhost:3000/showroom), select the Corolla, and switch to **Interactive 3D**. Try a different paint finish and open the bonnet.
+1. Open the [showroom](http://localhost:3000/showroom?view=toyota), select the Corolla, and switch to **Interactive 3D**. Try a different paint finish and open the bonnet.
 2. Browse the [vehicle catalog](http://localhost:3000/vehicles), open a vehicle, and choose **Compare with the collection** to compare it with another model.
 3. Sign in as a customer and choose **Reserve this model**. Confirm the simulated deposit, then open your [dashboard](http://localhost:3000/dashboard) to see the order. You can also request a [test drive](http://localhost:3000/test-drive).
 4. Sign in with your seeded admin account and open the [admin console](http://localhost:3000/admin) to review orders and appointments.
@@ -79,6 +80,14 @@ npm run build
 | [`src/lib`](src/lib) | Server data access, business logic, and asset configuration |
 | [`prisma`](prisma) | Database schema, migrations, and seed script |
 | [`public/renders`](public/renders) and [`scripts`](scripts) | Studio media, rendering tools, and verification |
+
+## Studio gallery
+
+| Front three-quarter | Rear exterior | Cabin panorama |
+| :---: | :---: | :---: |
+| [![Platinum Pearl Corolla front studio render](public/renders/corolla-2014/hero-preview.jpg)](public/renders/corolla-2014/hero-4k.jpg) | [![Corolla rear exterior studio render](public/renders/corolla-2014/rear-preview.jpg)](public/renders/corolla-2014/rear-4k.jpg) | [![Equirectangular Corolla cabin panorama](public/renders/corolla-2014/cabin-preview.jpg)](public/renders/corolla-2014/cabin-4k.jpg) |
+
+Select any preview to open its full-size 4K Blender Cycles render. The [720p camera film](public/renders/corolla-2014/cinematic.mp4) and [hybrid rendering workflow](docs/assets/HYBRID-RENDERING.md) show how the studio media complements the real-time viewer.
 
 ## Asset credits
 
