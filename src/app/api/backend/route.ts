@@ -92,6 +92,8 @@ export async function POST(request: NextRequest) {
         );
       let user = await prisma.user.findUnique({ where: { email } });
       if (action === "register") {
+        if (email === "admin@muntazirmotors.pk")
+          throw new Error("This email is reserved for the showroom admin");
         if (user) throw new Error("Account already exists");
         user = await prisma.user.create({
           data: {

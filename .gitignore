@@ -8,6 +8,8 @@ next-env.d.ts
 *.tsbuildinfo
 *.log
 prisma/*.db*
+prisma/postgres/schema.prisma
+.vercel/
 .tools/
 render-work/
 Muntazir_Motors.zip

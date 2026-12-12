@@ -79,6 +79,12 @@ npm run check:hybrid
 npm run build
 ```
 
+## Vercel deployment
+
+Import this repository as a Next.js project and connect a Neon database for the Production environment. Use the integration’s default environment variable names, `DATABASE_URL` for the pooled connection and `DATABASE_URL_UNPOOLED` for the direct connection. Connect a separate database branch for Preview deployments.
+
+The Vercel build derives the PostgreSQL schema from `prisma/schema.prisma`, applies migrations from `prisma/postgres/migrations`, seeds the catalog, and builds the app. When changing the model, add migrations for both databases. To use the hosted admin console, set `SHOWROOM_DEMO_ADMIN_PASSWORD` as a sensitive Production environment variable, redeploy, and sign in as `admin@muntazirmotors.pk`.
+
 ## Project layout
 
 | Path | Contents |
