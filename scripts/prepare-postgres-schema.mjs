@@ -9,10 +9,14 @@ if (!sqliteDatasource.test(schema)) {
   throw new Error("Expected the local SQLite datasource in prisma/schema.prisma.");
 }
 
+const directUrlEnv = !process.env.DATABASE_URL_UNPOOLED && process.env.POSTGRES_URL_NON_POOLING
+  ? "POSTGRES_URL_NON_POOLING"
+  : "DATABASE_URL_UNPOOLED";
+
 const postgresDatasource = `datasource db {
   provider  = "postgresql"
   url       = env("DATABASE_URL")
-  directUrl = env("DATABASE_URL_UNPOOLED")
+  directUrl = env("${directUrlEnv}")
 }`;
 
 mkdirSync(destination, { recursive: true });
